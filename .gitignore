@@ -1,0 +1,12 @@
+# Node modules (semua service)
+**/node_modules/
+
+# Environment variables (semua service)
+**/.env
+
+# Logs
+**/*.log
+
+# Optional: system files
+.DS_Store
+Thumbs.db
